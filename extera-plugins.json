@@ -1,0 +1,8 @@
+{
+  "schema": 1,
+  "name": "Hold2x",
+  "description": "Temporary playback speed while holding the screen",
+  "author": "wneneks",
+  "homepage": "https://github.com/wneneks/Hold2x",
+  "plugins": []
+}
